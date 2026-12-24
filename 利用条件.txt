@@ -1,0 +1,24 @@
+とり灯（試作版） 利用条件
+
+(C) 2026 AVY PROJECT
+
+■ できること
+このゲームを、無料で自分のPCに入れて遊べます。感想を書くこと、遊んでいる画面の写真や動画を見せることも自由です。
+
+■ しないでほしいこと
+・ゲームのファイルを、売ったり、ほかの場所に置き直したりすること
+・中の絵、音、プログラムを取り出して、ほかの物に使うこと
+・Unityの部品だけを取り出して使うこと、改造や解析をすること（法律で認められている場合を除く）
+
+■ ご注意
+試作版です。動作は保証できません。使って起きた損害について、AVY PROJECTと部品の作者は責任を負えません。
+
+■ 使っている部品
+Unity（Unity Technologies）で作りました。
+とり灯 was made with Unity®. Unity is a trademark or registered trademark of Unity Technologies.
+絵、音、音楽は、このゲームのために作った物です。画面の文字は、遊ぶPCに入っている書体で表示します。
+
+Newtonsoft.Json: The MIT License (MIT), Copyright (c) 2007 James Newton-King
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
